@@ -1,0 +1,221 @@
+@import url(reset.css);
+@import url(fonts.css);
+
+body {
+  font-family: 'LatoRegular', serif;
+  font-size: 14px;
+}
+.title {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  background-color: rgb(133, 14, 230);
+  color: #fff;
+}
+
+.rools {
+  margin-bottom: 30px;
+}
+
+.rools .subtitle {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(133, 14, 230);
+  background-color: rgb(202, 197, 207);
+}
+
+.block1,
+.block2,
+.block3,
+.block4,
+.block5,
+.block6,
+.block7,
+.block8 {
+  background-color: #77608d;
+}
+
+.inline1,
+.inline2,
+.inline3,
+.inline4,
+.inline5,
+.inline6,
+.block7_1,
+.inline8 {
+  background-color: #7a956b;
+}
+.inline-block1,
+.inline-block2,
+.inline-block3,
+.inline-block4,
+.inline-block5,
+.inline-block6,
+.block7_2,
+.inline-block8 {
+  background-color: #794f45;
+}
+
+.block1 {
+  padding: 20px 40px 10px 15px;
+}
+
+.inline1 {
+  padding: 20px 40px 10px 15px;
+}
+
+.inline-block1 {
+  padding: 20px 40px 10px 15px;
+}
+
+.block2 {
+  margin: 20px 40px 10px 15px;
+}
+
+.inline2 {
+  margin: 20px 40px 10px 15px;
+}
+
+.inline-block2 {
+  margin: 20px 40px 10px 15px;
+}
+
+.block3 {
+  width: 450px;
+}
+
+.inline3 {
+  min-width: 450px;
+}
+
+.inline-block3 {
+  max-width: 45%;
+}
+
+.block4 {
+  height: 150px;
+}
+
+.inline4 {
+  min-width: 250px;
+}
+
+.inline-block4 {
+  max-width: 35%;
+}
+
+.block5 {
+  box-sizing: content-box;
+  border: 12px green solid;
+}
+
+.inline5 {
+  box-sizing: content-box;
+  min-width: 250px;
+  padding: 20px;
+  border: 12px green solid;
+}
+
+.inline-block5 {
+  box-sizing: content-box;
+  max-width: 35%;
+  border: 12px green solid;
+}
+
+.block6 {
+  border: 12px green solid;
+}
+
+.inline6 {
+  min-width: 250px;
+  padding: 20px;
+  border: 12px green solid;
+}
+
+.inline-block6 {
+  max-width: 35%;
+  border: 12px green solid;
+}
+
+.block7 {
+  padding: 15px;
+  max-height: 70px;
+  overflow: scroll;
+}
+
+.block7_1 {
+  padding: 15px;
+  max-height: 70px;
+  overflow: hidden;
+}
+
+.block7_2 {
+  padding: 15px;
+  white-space: nowrap;
+  overflow: auto;
+}
+
+.block8 {
+  width: 150px;
+  margin: 15px 0;
+  padding: 0 15px;
+  display: inline;
+}
+
+.inline8 {
+  width: 150px;
+  margin: 15px 0;
+  padding: 0 15px;
+  display: block;
+}
+
+.inline-block8 {
+  width: 150px;
+  margin: 15px 0;
+  padding: 0 15px;
+  display: block;
+}
+
+.example {
+  padding: 82px 0;
+  max-width: 1320px;
+  margin: 0 auto;
+  background-color: rgb(160, 227, 205);
+  color: #2f302c;
+  text-align: center;
+}
+
+.example .subtitle {
+  margin-bottom: 72px;
+  text-transform: uppercase;
+  font-size: 32px;
+  font-weight: 800;
+}
+.items {
+  margin: 0 106px;
+  font-size: 0;
+}
+.item {
+  display: inline-block;
+  width: 33.333%;
+  margin-bottom: 76px;
+  padding: 0 34px;
+  text-align: center;
+}
+.icon {
+  margin-bottom: 24px;
+}
+.content {
+  font-size: 16px;
+  line-height: 1.25;
+}
+.item-title {
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+.item-text {
+  color: #7e7f7c;
+  font-weight: 500;
+  text-align: justify;
+}
